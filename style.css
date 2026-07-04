@@ -1,0 +1,522 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+
+    height: 100vh;
+
+    background-image: url("fotos/Foto_Portada_4Años.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.overlay {
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+button {
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    font-size: 1.2rem;
+
+    cursor: pointer;
+}
+
+#carta {
+
+    min-height: 100vh;
+
+    padding: 80px;
+
+    background: #fff5fa;
+
+    text-align: center;
+}
+
+#carta h2 {
+
+    font-size: 3rem;
+
+    color: #ff4f9a;
+}
+
+#carta p {
+
+    max-width: 800px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    font-size: 1.2rem;
+
+    color: #444;
+}
+.carta-contenedor {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+}
+.fotos img {
+
+    width: 280px;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+.fotos img:hover {
+
+    transform: scale(1.08);
+
+}
+#timeline {
+
+    background: white;
+
+    padding: 80px;
+
+    text-align: center;
+}
+
+.evento {
+
+    max-width: 700px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    background: #fff5fa;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.evento h3 {
+
+    color: #ff4f9a;
+
+    font-size: 2rem;
+}
+#contador {
+
+    padding: 80px;
+
+    text-align: center;
+
+    background: #fff5fa;
+}
+
+.contador-card {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+#dias {
+
+    font-size: 4rem;
+
+    color: #ff4f9a;
+
+    margin-bottom: 15px;
+}
+
+#tiempoJuntos {
+
+    font-size: 3rem;
+
+    color: #ff4f9a;
+
+    line-height: 1.5;
+}
+.oculto {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fotos img {
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+
+}
+
+.fotos img:hover {
+
+    transform:
+        scale(1.08)
+        rotate(1deg);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.3);
+
+}
+
+.corazon {
+
+    position: fixed;
+
+    font-size: 2rem;
+
+    animation: flotar 10s linear infinite;
+
+    opacity: 0.3;
+
+}
+
+@keyframes flotar {
+
+    from {
+
+        transform:
+            translateY(100vh);
+
+    }
+
+    to {
+
+        transform:
+            translateY(-100px);
+
+    }
+
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.carta-contenedor {
+
+    backdrop-filter: blur(15px);
+
+    background:
+        rgba(255,255,255,0.75);
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 1000;
+
+    background: rgba(255,255,255,0.85);
+
+    backdrop-filter: blur(15px);
+
+    padding: 12px 25px;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    gap: 25px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+
+    text-decoration: none;
+
+    color: #ff4f9a;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+
+    transform: scale(1.1);
+
+    color: #ff1f7a;
+}
+
+#botonEntrar {
+
+    opacity: 0;
+
+    transition: 1s;
+}
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    z-index: 5000;
+
+    width: 100%;
+
+    height: 100%;
+
+    left: 0;
+
+    top: 0;
+
+    background: rgba(0,0,0,0.9);
+}
+
+#imagenGrande {
+
+    max-width: 90%;
+
+    max-height: 90%;
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.cerrar {
+
+    color: white;
+
+    font-size: 40px;
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 30px;
+
+    cursor: pointer;
+}
+
+#mensajeOculto {
+
+    opacity: 0;
+
+    transform: scale(0.8);
+
+    transition: 1s;
+}
+
+#mensajeOculto.mostrar {
+
+    opacity: 1;
+
+    transform: scale(1);
+}
+
+.corazon-dinamico {
+
+    position: fixed;
+
+    bottom: -50px;
+
+    animation: subir 10s linear forwards;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+@keyframes subir {
+
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+
+.fotos img {
+
+    background: white;
+
+    padding: 12px 12px 45px 12px;
+
+    border-radius: 5px;
+}
+
+.fotos img:nth-child(odd) {
+
+    transform: rotate(-2deg);
+}
+
+.fotos img:nth-child(even) {
+
+    transform: rotate(2deg);
+}
+
+.petalo {
+
+    position: fixed;
+
+    top: -50px;
+
+    pointer-events: none;
+
+    z-index: 9999;
+
+    animation: caer linear forwards;
+}
+@keyframes caer {
+
+    from {
+
+        transform:
+            translateY(-50px)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+.fotos {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 50px;
+}
+
+#amoDeTi {
+
+    padding: 80px;
+
+    text-align: center;
+
+    background: white;
+}
+
+.cualidades {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+}
+
+.cualidades div {
+
+    background: #fff5fa;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.1);
+
+    transition: .3s;
+}
+
+.cualidades div:hover {
+
+    transform: translateY(-10px);
+}
